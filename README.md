@@ -3,8 +3,8 @@
 # Self-Diagonising-IMU
 
 **Author:** Manzi Alain Kevin, Aerospace Engineering, Kent State University
-
 **Date:** December 2026
+
 
 Drone IMU vibration detection and rejection in MATLAB and Simulink, using notch filters that track changing motor speed. MathWorks Global Student Challenge project 2026
 
@@ -44,4 +44,5 @@ Claude (Anthropic) and Gemini suggested the better approach to use and helped me
 ## My next move
 
 Detect a damaged propeller from its vibration and raise a warning.
-                                                                                               ## By  MANZI ALAIN KEVIN
+                                                                                              
+                                                                                                By  MANZI ALAIN KEVIN

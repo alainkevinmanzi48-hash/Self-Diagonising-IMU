@@ -49,4 +49,4 @@ Claude (Anthropic) and Gemini suggested the better approach to use and helped me
 Detect a damaged propeller from its vibration and raise a warning.
                                                                                               
                                                                                             
-                                                                                          <ins>By  MANZI ALAIN KEVIN</ins>
+                                                                                      By  MANZI ALAIN KEVIN

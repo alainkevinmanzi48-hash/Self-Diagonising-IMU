@@ -13,7 +13,7 @@ Drone IMU vibration detection and rejection in MATLAB and Simulink, using notch 
 
 
 
-## <ins>WHAT IS AN IMU</ins>
+# <ins>WHAT IS AN IMU</ins>
 
 An IMU is how a drone senses its own movement. Motor vibration confuses it, and my system cleans up the signal
 
@@ -26,7 +26,7 @@ Entry in progress for the MathWorks Global Student Challenge.
 
 
 
-##<ins> Files </ins>
+#<ins> Files </ins>
 
 - `imu_vibration_starter.m`: detects two vibration frequencies and removes them with fixed notch filters (MATLAB and Simulink).
 - `imu_tracking.m`: notch filters that follow a changing motor frequency (MATLAB).
@@ -37,7 +37,7 @@ Entry in progress for the MathWorks Global Student Challenge.
 Open a script in MATLAB and press Run. Simulink is needed for the Simulink parts in this project as well. You need to find one.
 
 
-## <ins> My Results (simulated gyro data, RMS error in rad/s) </ins>
+# <ins> My Results (simulated gyro data, RMS error in rad/s) </ins>
 
 
 | Test | Unfiltered | Comparison | This method |

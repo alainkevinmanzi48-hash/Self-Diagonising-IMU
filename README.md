@@ -57,4 +57,4 @@ Data is simulated. The second vibration is assumed to be at twice the main frequ
 Detect a damaged propeller from its vibration and raise a warning.
                                                                                               
                                                                                             
-                                                                                     # By  MANZI ALAIN KEVIN
+                                                                                     @ By  MANZI ALAIN KEVIN

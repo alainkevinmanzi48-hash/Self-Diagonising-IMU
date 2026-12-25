@@ -48,7 +48,7 @@ Open any `.m` script in MATLAB and press **Run**. Simulink is required to run th
 
 
 
-### 6. Additional Model / Plot View
+### 5. Additional Model / Plot View
 ![Additional model or plot view](Screenshot%202026-12-25%20041308.png)
 *Supplemental plot or Simulink view from the project testing.*
 

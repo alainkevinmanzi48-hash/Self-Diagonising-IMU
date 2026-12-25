@@ -9,18 +9,18 @@
 
 Drone IMU vibration detection and rejection in MATLAB and Simulink, using notch filters that track changing motor speed. 
 
-![MathWorks Global Student Challenge project 2026](https://img.shields.io/badge/MathWorks_Global_Student_Challenge_project_2026-blue)
+## ![MathWorks Global Student Challenge project 2026](https://img.shields.io/badge/MathWorks_Global_Student_Challenge_project_2026-blue)
 
 ## <ins>WHAT IS AN IMU</ins>
 
-An IMU is how a drone senses its own movement. Motor vibration confuses it, and my system cleans up the signal
+**An IMU is how a drone senses its own movement. Motor vibration confuses it, and my system cleans up the signal**
 
 
 ## <ins> Self-Diagnosing IMU </ins>: Drone vibration rejection
 
 Entry in progress for the MathWorks Global Student Challenge.
 
-<ins>Project</ins>: Vibration Detection and Rejection from IMU Data.
+<ins>**Project**</ins>: Vibration Detection and Rejection from IMU Data.
 
 
 
@@ -57,4 +57,4 @@ Data is simulated. The second vibration is assumed to be at twice the main frequ
 Detect a damaged propeller from its vibration and raise a warning.
                                                                                               
                                                                                             
-                                                                                     @ By  MANZI ALAIN KEVIN
+                                                                                          @ By  MANZI ALAIN KEVIN

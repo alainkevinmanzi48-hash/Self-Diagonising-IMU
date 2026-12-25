@@ -42,7 +42,7 @@ Data is simulated. The second vibration is assumed to be at twice the main frequ
 
 ##<ins> Use of generative AI </ins>
 
-Claude (Anthropic) and Gemini suggested the better approach to use and helped me to understand the code better. I ran the code in MATLAB as well and checked for the best  results for my project, and this helped me to understand the concept better.
+ Gemini suggested the better approach to use and helped me to understand the code better. I ran the code in MATLAB as well and checked for the best  results for my project, and this helped me to understand the concept better.
 
 ## My next move
 

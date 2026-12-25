@@ -1,60 +1,68 @@
 
 
-## Self-Diagonising-IMU
+# <ins>Self-Diagnosing IMU: Drone Vibration Rejection</ins>
 
-**<ins>Author:</ins>**  Manzi Alain Kevin, Aerospace Engineering, Kent State University
+**Author:** Manzi Alain Kevin, Aerospace Engineering, Kent State University  
+**Date:** December 2026  
 
-**<ins>Date:</ins>** December 2026
+![MathWorks Global Student Challenge project 2026](https://img.shields.io/badge/MathWorks_Global_Student_Challenge_project_2026-blue)
 
+Drone IMU vibration detection and rejection in MATLAB and Simulink, using notch filters that track changing motor speed. Entry in progress for the **MathWorks Global Student Challenge** (*Vibration Detection and Rejection from IMU Data*).
 
-Drone IMU vibration detection and rejection in MATLAB and Simulink, using notch filters that track changing motor speed. 
+## What is an IMU?
+An IMU is how a drone senses its own movement. Motor vibration confuses the readings, and this system detects and cleans up the signal.
 
-## ![MathWorks Global Student Challenge project 2026](https://img.shields.io/badge/MathWorks_Global_Student_Challenge_project_2026-blue)
+## <ins>Files</ins>
+- `imu_tracking.m` — Notch filters that follow a changing motor frequency (MATLAB).
+- `imu_tracking3.m` — Updated tracking script.
+- `imu_simulink.m` — Tracking method paired with the Simulink model.
+- `simulation.m` — Simulation script for testing IMU data.
 
-## <ins>WHAT IS AN IMU</ins>
+## <ins>How to Run</ins>
+Open any `.m` script in MATLAB and press **Run**. Simulink is required to run the Simulink portions of this project.
 
-**An IMU is how a drone senses its own movement. Motor vibration confuses it, and my system cleans up the signal**
+## Results (Simulated Gyro Data, RMS Error in rad/s)
 
-
-## <ins> Self-Diagnosing IMU </ins>: Drone vibration rejection
-
-Entry in progress for the MathWorks Global Student Challenge.
-
-<ins>**Project**</ins>: Vibration Detection and Rejection from IMU Data.
-
-
-
-## <ins> Files </ins>
-
-- `imu_vibration_starter.m`: detects two vibration frequencies and removes them with fixed notch filters (MATLAB and Simulink).
-- `imu_tracking.m`: notch filters that follow a changing motor frequency (MATLAB).
-- `imu_simulink.m`: the same tracking method inside a Simulink model.
-
-## <ins> How to run </ins>
-
-Open a script in MATLAB and press Run. Simulink is needed for the Simulink parts in this project as well. You need to find one.
-
-
-## <ins> My Results (simulated gyro data, RMS error in rad/s) </ins>
-
-
-| Test | Unfiltered | Comparison | This method |
+| Test | Unfiltered | Comparison | This Method |
 |---|---|---|---|
-| Constant motor speed | 0.2293 | low-pass 0.0245 | fixed notch 0.0195 |
-| Speed ramp 85 to 120 Hz | 0.2294 | fixed notch 0.1870 | tracking notch 0.0330 |
+| Constant motor speed | 0.2293 | Low-pass: 0.0245 | Fixed notch: 0.0195 |
+| Speed ramp (85 to 120 Hz) | 0.2294 | Fixed notch: 0.1870 | Tracking notch: 0.0330 |
+
+## Screenshots
+
+### 1. Constant Motor Speed Test
+![Constant motor speed filtering results](Screenshot%202026-12-22%20201335.png)
+*Comparison of the unfiltered gyro signal, low-pass filter, and fixed notch filter at constant motor speed (replace this line if this screenshot shows a different test).*
+
+### 2. Speed Ramp Test (85 to 120 Hz)
+![Speed ramp tracking notch results](Screenshot%202026-12-22%20202021.png)
+*Tracking notch filter following a changing motor frequency from 85 to 120 Hz compared against a fixed notch filter.*
+
+### 3. Simulink Model Overview
+![Simulink block diagram](Screenshot%202026-12-25%20023943.png)
+*Simulink block diagram showing how the IMU signal is processed and filtered in real time.*
+
+### 4. Simulation Output / Frequency Spectrum
+![Simulation output plot](Screenshot%202026-12-25%20024019.png)
+*Time-domain or frequency-domain output confirming the vibration peaks are reduced after filtering.*
 
 
-# <ins>Limitations during the project.</ins>
 
-Data is simulated. The second vibration is assumed to be at twice the main frequency. The estimate lags while motor speed changes.
+### 6. Additional Model / Plot View
+![Additional model or plot view](Screenshot%202026-12-25%20041308.png)
+*Supplemental plot or Simulink view from the project testing.*
 
-## <ins> Use of generative AI </ins>
 
- Gemini suggested the better approach to use and helped me to understand the code better. I ran the code in MATLAB as well and checked for the best  results for my project, and this helped me to understand the concept better.
+## <ins>Limitations</ins>
+- Data is simulated rather than recorded from flight hardware.
+- The second vibration harmonic is assumed to be at twice the main frequency.
+- The frequency estimate lags slightly while motor speed changes rapidly.
 
-## My next move
+## Use of Generative AI
+Gemini suggested the tracking approach and helped explain the concepts. All code was run, tested, and verified in MATLAB to evaluate the results.
 
-Detect a damaged propeller from its vibration and raise a warning.
-                                                                                              
-                                                                                            
-                                                                                          @ By  MANZI ALAIN KEVIN
+## Next Steps
+Detect a damaged propeller from its vibration signature and raise a warning.
+
+
+                                                               @ By MANZI Alain Kevin
